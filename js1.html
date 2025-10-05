@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+</head>
+<body>
+        <script>
+                let firstname = prompt("What is your first name?");
+                let lastname = prompt("What is your last name?");
+                alert("Your name is " + firstname + " " + lastname);
+        </script>
+        <h1 id="children"></h1>
+        <script>
+                let children = prompt("How many children do you have?");
+                let message;
+                if (children > 1) {
+                        message = "You have " + children + " children";
+                } else if (children == 1) {
+                        message = "You have one child";
+                } else {
+                        message = "You have no children";
+                }
+                document.getElementById("children").textContent = message;
+        </script>
+</body>
+</html>

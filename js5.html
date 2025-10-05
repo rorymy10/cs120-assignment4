@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+</head>
+<body>
+        <h1 id="input"></h1>
+        <script>
+                function timestable(num, id) {
+                        for (let i = 1; i < 13; i++) {
+                                document.getElementById(id).textContent += num + " * " + i + " = " + (num * i) + "\n";
+                        }
+                        document.getElementById(id).style.whiteSpace = 'pre-line';
+                }
+                let x = parseInt(prompt("Enter a number"));
+                timestable(x, "input");
+         </script>
+
+         <h1>Call with parameters:</h1>
+         <h1 id="three"></h1>
+         <hr>
+         <h1 id="seven"></h1>
+         <hr>
+         <h1 id="eleven"></h1>
+
+         <script>
+                timestable(3, "three")
+                timestable(7, "seven")
+                timestable(11, "eleven")
+         </script>
+</body>
+</html>
